@@ -1,10 +1,10 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="SZ-1R5yebTd2JA6Fsa_8">
-    <mxGraphModel dx="1805" dy="852" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
+    <mxGraphModel dx="1057" dy="499" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0" adaptiveColors="auto">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="underwriting" parent="1" style="swimlane;startSize=32;html=1;collapsible=0;pointerEvents=0;fillColor=#F7F8FA;swimlaneFillColor=#FFFFFF;strokeColor=#8BCB9F;fontColor=#1B1F24;fontSize=13;fontStyle=1;" value="[C] Reusable Underwriting API · logical view; topology unverified" vertex="1">
+        <mxCell id="underwriting" parent="1" style="swimlane;startSize=32;html=1;collapsible=0;pointerEvents=0;fillColor=#F7F8FA;swimlaneFillColor=#FFFFFF;strokeColor=#8BCB9F;fontColor=#1B1F24;fontSize=13;fontStyle=1;align=right;spacingRight=12;verticalAlign=top;" value="[C] Reusable Underwriting API · logical" vertex="1">
           <mxGeometry height="310" width="650" x="480" y="230" as="geometry" />
         </mxCell>
         <mxCell id="risk" parent="underwriting" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;spacing=8;fontColor=#1B1F24;fillColor=#E7F6EC;strokeColor=#8BCB9F;" value="&lt;b&gt;[C] 5 Dynamic risk ML&lt;/b&gt;&lt;br&gt;&lt;small&gt;Reassess on disclosures&lt;/small&gt;" vertex="1">
@@ -47,7 +47,7 @@
           <mxGeometry height="90" width="180" x="740" y="90" as="geometry" />
         </mxCell>
         <mxCell id="tracker" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;spacing=8;fontColor=#1B1F24;fillColor=#E7F6EC;strokeColor=#8BCB9F;" value="&lt;b&gt;[C] Medical tracker&lt;/b&gt;&lt;br&gt;&lt;small&gt;Every case: automated + manual&lt;br&gt;Transcript / findings / summary&lt;/small&gt;" vertex="1">
-          <mxGeometry height="95" width="190" x="40" y="410" as="geometry" />
+          <mxGeometry height="95" width="190" x="230" y="410" as="geometry" />
         </mxCell>
         <mxCell id="pas" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;spacing=8;fontColor=#1B1F24;fillColor=#FFF6E0;strokeColor=#E8C36A;" value="&lt;b&gt;[U] 10 Policy system&lt;/b&gt;&lt;br&gt;&lt;small&gt;Execute authorized action&lt;br&gt;Receipt → customer notification&lt;/small&gt;" vertex="1">
           <mxGeometry height="95" width="180" x="940" y="750" as="geometry" />
@@ -85,7 +85,7 @@
         <mxCell id="controls" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;spacing=8;fontColor=#1B1F24;fillColor=#EEF4FF;strokeColor=#9DB8F2;" value="&lt;b&gt;[P] Safety &amp; data controls across the journey&lt;/b&gt;&lt;br&gt;Case-scoped authorization · minimize Gemini context · prompt-injection defense · validate findings / responses&lt;br&gt;Customer declaration + evidence completeness · audit versions / reasons · approve model/prompt/rule releases&lt;br&gt;&lt;small&gt;Yellow and model-provider access / retention are separate boundaries; settings need verification. RAG / external rules are not confirmed deployed.&lt;/small&gt;" vertex="1">
           <mxGeometry height="105" width="1100" x="20" y="900" as="geometry" />
         </mxCell>
-        <mxCell id="e1" edge="1" parent="1" source="cust" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;" target="wa" value="referral">
+        <mxCell id="e1" edge="1" parent="1" source="cust" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;" target="wa" value="NSTP">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e2" edge="1" parent="1" source="wa" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;" target="orch" value="messages">
@@ -95,36 +95,36 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e4" edge="1" parent="1" source="orch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;" target="risk" value="findings">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" x="-0.7" as="geometry" />
         </mxCell>
         <mxCell id="e8" edge="1" parent="1" source="gate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;" target="execution" value="yes">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e9" edge="1" parent="1" source="gate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;;exitX=0;exitY=0.5;entryX=1;entryY=0.25;" target="human" value="review">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="e9" edge="1" parent="1" source="gate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;entryX=1;entryY=0.25;" target="human" value="review">
+          <mxGeometry relative="1" x="-0.7" as="geometry" />
         </mxCell>
         <mxCell id="e10" edge="1" parent="1" source="human" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;" target="execution" value="reviewed action">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e11" edge="1" parent="1" source="human" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;dashed=1;;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="mon" value="adjudicate">
+        <mxCell id="e11" edge="1" parent="1" source="human" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;dashed=1;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="mon" value="adjudicate">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e12" edge="1" parent="1" source="cust" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;;exitX=0.5;exitY=1;entryX=0.2;entryY=0;" target="proposal" value="reuse">
+        <mxCell id="e12" edge="1" parent="1" source="cust" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;exitX=0.5;exitY=1;entryX=0.2;entryY=0;" target="proposal" value="reuse">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e13" edge="1" parent="1" source="proposal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;dashed=1;;exitX=0.8;exitY=0;entryX=0.2;entryY=1;" target="orch" value="[P] context">
+        <mxCell id="e13" edge="1" parent="1" source="proposal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;dashed=1;exitX=0.8;exitY=0;entryX=0.2;entryY=1;" target="orch" value="[P] context">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e14" edge="1" parent="1" source="orch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;dashed=1;;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="tracker" value="">
+        <mxCell id="e14" edge="1" parent="1" source="orch" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;dashed=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="tracker" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="e15" edge="1" parent="1" source="risk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;" target="human" value="medium/high">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e16" edge="1" parent="1" source="execution" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;" target="pas" value="command / result">
+        <mxCell id="e16" edge="1" parent="1" source="execution" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;startArrow=classic;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="pas" value="command / result">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e17" edge="1" parent="1" source="execution" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;dashed=1;;exitX=0.5;exitY=1;entryX=0.8;entryY=0;" target="mon" value="audit">
+        <mxCell id="e17" edge="1" parent="1" source="execution" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;fontSize=12;endArrow=classic;strokeColor=#8A94A6;fontColor=#5A626E;defaultLabelBackgroundColor=page;dashed=1;exitX=0;exitY=0.8;entryX=1;entryY=0.3;" target="mon" value="audit">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
